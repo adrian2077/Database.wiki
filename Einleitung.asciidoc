@@ -1,0 +1,5 @@
+Database ist ein Open-Source-Project. Dieses finanziert sich durch Abos, die gekauft werden müssen. Es gibt 3 Abos: 
+Premium : 7,99€ im Monat
+Education : 89,35€ im Jahr pro 100 Studenten
+Business : 163,99€ im Jahr pro 200 Arbeitern.
+Es gibt auch eine kostenlose 7-Tage-Testversion mit eingeschränkten Funktionen.
