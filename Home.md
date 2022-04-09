@@ -1,1 +1,1 @@
-Welcome to the Database wiki!
+<b>Welcome to the Database wiki!</b>
